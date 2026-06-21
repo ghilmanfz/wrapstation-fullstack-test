@@ -1,0 +1,10 @@
+# Core
+ultralytics>=8.2.0
+opencv-python>=4.8.0
+
+# Optional: only needed if you use download_dataset.py
+kagglehub>=0.3.0
+
+# NOTE: For GPU (CUDA) training on the RTX 3060, install the CUDA build of
+# PyTorch FIRST, before installing ultralytics, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124

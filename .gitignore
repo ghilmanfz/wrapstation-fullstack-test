@@ -1,0 +1,31 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ===== Part 1: AI Training (YOLO) =====
+# Large Kaggle dataset - download separately (see README)
+01-ai-training/dataset/
+# YOLO training logs & checkpoints
+01-ai-training/runs/
+# Base / AMP models auto-downloaded at train time (any location)
+yolo*.pt
+# (weights/best.pt and samples/result.jpg ARE committed as proof of the model)
+
+# ===== Part 2: Camera =====
+# Photos saved at runtime
+02-iot-embedded-camera/captures/
+
+# ===== Part 3: CodeIgniter =====
+# Restore with `composer install`
+03-codeigniter-cms/vendor/
+# Local config - see README for the values
+03-codeigniter-cms/.env
+
+# ===== OS / Editors =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

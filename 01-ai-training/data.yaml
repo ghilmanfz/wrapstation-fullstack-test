@@ -1,0 +1,7 @@
+path: "C:/laragon/www/wrapstation-fullstack-test/01-ai-training/dataset/Fruits by YOLO/Fruits by YOLO"
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 9
+names: ['Apple', 'Banana', 'Grapes', 'Kiwi', 'Mango', 'Orange', 'Pineapple', 'Sugerapple', 'Watermelon']
